@@ -10,7 +10,8 @@ It _CAN_ (See: [What's the Catch](https://github.com/rcmaehl/FreezeToStock/wiki/
 * Firefox
 * Internet Explorer
 * Microsoft Mouse & Keyboard
-* MS Edge (new)
+* Microsoft PowerToys
+* Microsoft Edge (new)
 * Nvidia ShadowPlay*
 * OBS
 * Oculus VR
